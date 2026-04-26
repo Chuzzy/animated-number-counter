@@ -83,5 +83,9 @@ function animate() {
 }
 
 .controls {
+  * {
+    display: inline;
+    margin: 0 1rem;
+  }
 }
 </style>
